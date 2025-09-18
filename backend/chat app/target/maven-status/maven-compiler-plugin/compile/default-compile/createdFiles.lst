@@ -1,0 +1,14 @@
+com/chatapp/model/ChatMessage.class
+com/chatapp/model/ChatMessage$MessageType.class
+com/chatapp/service/ChatService.class
+com/chatapp/websocket/ChatWebSocketHandler.class
+com/chatapp/config/WebSocketConfig.class
+com/chatapp/controller/ChatTypingController.class
+com/chatapp/config/KafkaProducerConfig.class
+com/chatapp/controller/ChatWebSocketStompController.class
+com/chatapp/repository/ChatMessageRepository.class
+com/chatapp/config/KafkaConsumerConfig.class
+com/chatapp/config/WebConfig.class
+com/chatapp/ChatappApplication.class
+com/chatapp/service/ChatMessageConsumer.class
+com/chatapp/controller/ChatController.class

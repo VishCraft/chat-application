@@ -1,0 +1,13 @@
+/Users/vishalkompella/Downloads/chat app/src/main/java/com/chatapp/controller/ChatController.java
+/Users/vishalkompella/Downloads/chat app/src/main/java/com/chatapp/ChatappApplication.java
+/Users/vishalkompella/Downloads/chat app/src/main/java/com/chatapp/service/ChatMessageConsumer.java
+/Users/vishalkompella/Downloads/chat app/src/main/java/com/chatapp/config/WebSocketConfig.java
+/Users/vishalkompella/Downloads/chat app/src/main/java/com/chatapp/config/KafkaProducerConfig.java
+/Users/vishalkompella/Downloads/chat app/src/main/java/com/chatapp/model/ChatMessage.java
+/Users/vishalkompella/Downloads/chat app/src/main/java/com/chatapp/controller/ChatWebSocketStompController.java
+/Users/vishalkompella/Downloads/chat app/src/main/java/com/chatapp/repository/ChatMessageRepository.java
+/Users/vishalkompella/Downloads/chat app/src/main/java/com/chatapp/controller/ChatTypingController.java
+/Users/vishalkompella/Downloads/chat app/src/main/java/com/chatapp/config/WebConfig.java
+/Users/vishalkompella/Downloads/chat app/src/main/java/com/chatapp/config/KafkaConsumerConfig.java
+/Users/vishalkompella/Downloads/chat app/src/main/java/com/chatapp/websocket/ChatWebSocketHandler.java
+/Users/vishalkompella/Downloads/chat app/src/main/java/com/chatapp/service/ChatService.java

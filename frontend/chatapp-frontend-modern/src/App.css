@@ -1,0 +1,213 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.chat-app-container {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    height: 80vh; /* Make the chat app take 80% of viewport height */
+    max-height: 800px;
+}
+
+.chat-header {
+    background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+    color: white;
+    padding: 15px 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.chat-header h2 {
+    margin: 0;
+    font-size: 1.5em;
+    font-weight: 600;
+}
+
+.status-indicator {
+    font-size: 0.9em;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-weight: 500;
+}
+
+.status-indicator.connected {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.status-indicator.disconnected {
+    background-color: #f44336;
+    color: white;
+}
+
+.chat-messages-container {
+    flex-grow: 1;
+    padding: 20px;
+    overflow-y: auto;
+    background-color: #fcfcfc;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Speech bubble style for chat messages */
+.chat-message {
+    background-color: #e3f2fd;
+    border-radius: 18px 18px 18px 4px;
+    padding: 10px 15px;
+    margin-bottom: 10px;
+    max-width: 80%;
+    align-self: flex-start;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    word-wrap: break-word;
+    position: relative;
+    margin-right: auto;
+}
+
+/* Self message bubble (right aligned, different color) */
+.chat-message.self {
+    background-color: #c8e6c9;
+    align-self: flex-end;
+    border-radius: 18px 18px 4px 18px;
+    margin-left: auto;
+    margin-right: 0;
+    text-align: right;
+}
+
+.chat-message.self .message-sender {
+    color: #2e7d32;
+}
+.typing-indicator {
+    font-style: italic;
+    color: #888;
+    margin-top: 5px;
+    margin-left: 10px;
+    font-size: 0.95em;
+}
+
+.chat-message .message-sender {
+    font-weight: 600;
+    color: #3f51b5;
+    margin-right: 5px;
+}
+
+.chat-message .message-content {
+    color: #333;
+}
+
+.chat-message .message-timestamp {
+    font-size: 0.75em;
+    color: #999;
+    margin-left: 10px;
+    white-space: nowrap;
+}
+
+.join-message, .error-message {
+    background-color: #f0f0f0;
+    color: #666;
+    text-align: center;
+    font-style: italic;
+    align-self: center;
+    max-width: 90%;
+}
+
+.error-message {
+    background-color: #ffebee;
+    color: #d32f2f;
+    font-weight: 500;
+}
+
+/* Styling for messages sent by the current user (if user ID logic is implemented) */
+/* .chat-message.self {
+    background-color: #c8e6c9; 
+    align-self: flex-end;
+    text-align: right;
+}
+.chat-message.self .message-sender {
+    color: #2e7d32;
+}
+*/
+
+.chat-input-area {
+    display: flex;
+    padding: 15px 20px;
+    border-top: 1px solid #eee;
+    background-color: #f9f9f9;
+}
+
+.message-input {
+    flex-grow: 1;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 25px;
+    font-size: 1em;
+    margin-right: 10px;
+    transition: all 0.3s ease;
+}
+
+.message-input:focus {
+    border-color: #6a11cb;
+    box-shadow: 0 0 0 3px rgba(106, 17, 203, 0.2);
+    outline: none;
+}
+
+.send-button {
+    background: linear-gradient(45deg, #6a11cb 0%, #2575fc 100%);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 12px 25px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.send-button:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+.send-button:disabled {
+    background: #cccccc;
+    cursor: not-allowed;
+    opacity: 0.7;
+    transform: none;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .chat-app-container {
+        height: 95vh;
+        border-radius: 0;
+        box-shadow: none;
+    }
+    .chat-header h2 {
+        font-size: 1.3em;
+    }
+    .chat-input-area {
+        padding: 10px 15px;
+    }
+    .message-input, .send-button {
+        padding: 10px 15px;
+    }
+}
+
